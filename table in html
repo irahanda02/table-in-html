@@ -1,0 +1,62 @@
+practical 1.3
+
+<!DOCTYPE html>
+<html>
+   <head>
+      <title> practical 1.3 </title>
+</head>
+
+<body>
+<p> section A </p>
+<table border = "2">
+<tr>
+<th> name </th>
+<th> roll no. </th>
+<th> grade </th>
+<th> subject </th>
+
+</tr>
+
+<tr>
+<td>  ira  </td>
+<td> 1 </td>
+<td> 10 </td>
+<td> maths </td>
+</tr>
+
+
+<tr>
+<td>  aayushi </td>
+<td> 2 /td>
+<td> 10 </td>
+<td> maths </td>
+</tr>
+
+</table>
+<p> section A </p>
+<table border = "2">
+<tr>
+<th> name </th>
+<th> roll no. </th>
+<th> grade </th>
+<th> subject </th>
+
+</tr>
+
+<tr>
+<td>  ira  </td>
+<td> 1 </td>
+<td> 10 </td>
+<td> maths </td>
+</tr>
+
+
+<tr>
+<td>  aayushi </td>
+<td> 2 /td>
+<td> 10 </td>
+<td> maths </td>
+</tr>
+</table>
+</body>
+</html>
